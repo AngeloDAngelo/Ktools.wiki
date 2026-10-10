@@ -1,4 +1,4 @@
-# K_miR: miRNA family annotation from 7-mer seeds
+# K-miR: miRNA family annotation from 7-mer seeds
 
 [Documentation](Documentation) · [Module parameters](Module-parameters) · [CDR1as example](CDR1as-miRNA-example)
 
